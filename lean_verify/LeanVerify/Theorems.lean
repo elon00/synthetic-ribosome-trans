@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms synthetic_ribosome_trans_reentrancy_blocked
+#print axioms synthetic_ribosome_trans_underpaid_rejected
+#print axioms synthetic_ribosome_trans_zero_owner_rejected
+#print axioms synthetic_ribosome_trans_mint_preserves_cap
+#print axioms synthetic_ribosome_trans_mint_conserves_supply_diff
+end LeanVerify
